@@ -8,6 +8,10 @@
 
 Homepage is a modern, highly-configurable self-hosted application dashboard with 100+ service integrations. Deploy it on Railway in minutes to turn your stack into a beautiful start page.
 
+![Homepage dashboard](assets/screenshot.png)
+
+*Screenshot from the upstream Homepage project.*
+
 ## About Hosting
 
 Homepage runs as a single container with a persistent Railway volume for config (`/app/config`). Railway provides the compute, TLS at the edge, and a public URL. The service restarts automatically on failures via Railway's built-in health check. No external database or cache is needed — everything runs in one container.
